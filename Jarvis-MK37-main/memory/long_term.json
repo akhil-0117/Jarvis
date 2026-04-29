@@ -1,0 +1,29 @@
+{
+  "identity": {},
+  "preferences": {},
+  "projects": {},
+  "relationships": {},
+  "wishes": {},
+  "notes": {
+    "bought_grocery": {
+      "value": "just bought from grocery store",
+      "updated": "2026-04-26"
+    },
+    "has_surprise_for_everyone": {
+      "value": "has a surprise for everyone",
+      "updated": "2026-04-26"
+    },
+    "watching_mr_beast_video": {
+      "value": "everyone is now watching Mr. Beast's video",
+      "updated": "2026-04-26"
+    },
+    "bought_from_grocery_store": {
+      "value": "this was bought from grocery store",
+      "updated": "2026-04-26"
+    },
+    "delivery_info": {
+      "value": "two water cans delivered from discretionary",
+      "updated": "2026-04-27"
+    }
+  }
+}
